@@ -1,0 +1,16 @@
+{
+  "contacts": [
+    {
+      "id": 2,
+      "name": "Bob Martin",
+      "email": "bob@example.com",
+      "phone": "9876543210"
+    },
+    {
+      "name": "Anas Jaidi",
+      "email": "anas.jaidi@icloud.com",
+      "phone": "0623646116",
+      "id": 3
+    }
+  ]
+}
